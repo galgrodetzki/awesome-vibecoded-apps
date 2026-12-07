@@ -85,6 +85,7 @@ Every link is checked automatically each week, and broken entries are fixed or r
 - [Refetch](https://refetch.io) - An open-source alternative to Hacker News for exploring tech discussions and news.
 - [Spikelog](https://spikelog.com) - Simple metrics charts for scripts, cron jobs, and MVPs, built in a day with Cursor.
 - [Standup Buddy](https://standup-buddy.lovable.app) - Randomize your team's standup order with a simple click.
+- [StillSafe](https://stillsafe.galgrodetzki.workers.dev) - Checks a site you own for exposed keys, public source maps, and missing security headers.
 - [Stories of Life](https://stories-of-life.vercel.app) - Generate personalized bedtime stories based on your child's emotions.
 - [TikZ Editor](https://tikz.dev/editor/) - A WYSIWYG editor for LaTeX TikZ figures, built almost entirely by Codex.
 - [Time Tracker](https://time.wisdemic.com) - Simple and clean time tracking for productivity.
